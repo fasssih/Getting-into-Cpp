@@ -1,0 +1,62 @@
+g++ math1phy1.cpp -o math1phy1.exe
+.\math1phy1.exe
+
+g++ math2phy2.cpp -o math2phy2.exe
+.\math2phy2.exe
+
+g++ math3phy3.cpp -o math3phy3.exe
+.\math3phy3.exe
+
+g++ math4phy4.cpp -o math4phy4.exe
+.\math11phy11.exe
+
+g++ math5phy5.cpp -o math5phy5.exe
+.\math5phy5.exe
+
+g++ math6phy6.cpp -o math6phy6.exe
+.\math6phy6.exe
+
+g++ math7phy7.cpp -o math7phy7.exe
+.\math7phy7.exe
+
+g++ math8phy8.cpp -o math8phy8.exe
+.\math11phy11.exe
+
+g++ math9phy9.cpp -o math9phy9.exe
+.\math9phy9.exe
+
+g++ math10hy10.cpp -o math10phy10.exe
+.\math10phy10.exe
+
+g++ math11phy11.cpp -o math11phy11.exe
+.\math11phy11.exe
+
+g++ math12phy12.cpp -o math12phy12.exe
+.\math12phy12.exe
+
+g++ math13phy13.cpp -o math13phy13.exe
+.\math13phy13.exe
+
+g++ math14phy14.cpp -o math14phy14.exe
+.\math14phy14.exe
+
+g++ math15phy15.cpp -o math15phy15.exe
+.\math15phy15.exe
+
+g++ math16phy16.cpp -o math16phy16.exe
+.\math16phy16.exe
+
+g++ math17phy17.cpp -o math17phy17.exe
+.\math17phy17.exe
+
+g++ math18phy18.cpp -o math18phy18.exe
+.\math18phy18.exe
+
+g++ math19phy19.cpp -o math19phy19.exe
+.\math19phy19.exe
+
+g++ math20phy20.cpp -o math20phy20.exe
+.\math20phy20.exe
+
+g++ math67phy67.cpp -o math67phy67.exe
+.\math67phy67.exe
