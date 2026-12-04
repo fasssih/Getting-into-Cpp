@@ -1,9 +1,11 @@
 #include <iostream>
 using namespace std;
 int main(){
-    int x= 97;
-    while(x<123 ){
-        cout<<char(x)<<"  ";
-        x++;
+    char bmw[3];
+    bmw[0] = 'M';
+    bmw[1] = 'X';
+    bmw[2] = 'z';
+    for(char b: bmw){
+        cout<<b<<endl;
     }
 }
