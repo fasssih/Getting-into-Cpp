@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 int main(){
+    // Page 1 to 7
     string questions[] = {
     // A. Provinces, capitals and administrative areas
     "What is the capital of Khyber Pakhtunkhwa?",

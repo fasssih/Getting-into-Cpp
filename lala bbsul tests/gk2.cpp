@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 int main(){
+    // Page 8 to 20
     string questions[] = {
     "Which is the largest continent by area and population?",
     "Which is the smallest continent in the seven-continent model?",
